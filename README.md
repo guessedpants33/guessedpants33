@@ -1,4 +1,4 @@
-# Hi, I’m Rafay 👋
+# Hi, I’m Rafay
 
 ### Computer Science graduate from Durham University&nbsp;<img src="https://github.com/user-attachments/assets/df9f22c8-32b1-4198-88ba-aa5a6e55dff3" height="18" align="absmiddle" alt="" title="Durham University">
 
