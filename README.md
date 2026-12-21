@@ -4,7 +4,7 @@
 
 I like figuring out what slows software down. So far that’s taken me from tracking down bottlenecks in a Java backend to simulating how objects move under gravity.
 
-I’m especially interested in **distributed machine learning**, **parallel computing** and **backend engineering**.
+My interests span **artificial intelligence**, **distributed systems**, **high-performance computing** and **immersive technologies**.
 
 [LinkedIn](https://www.linkedin.com/in/m-rafay-abbas/) · [Dissertation](#dissertation) · [Projects](#projects) · [Experience](#experience)
 
