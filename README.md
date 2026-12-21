@@ -1,6 +1,6 @@
 # Hi, I’m Rafay 👋
 
-### Computer Science graduate from Durham University
+### Computer Science graduate from Durham University&nbsp;<img src="https://github.com/user-attachments/assets/df9f22c8-32b1-4198-88ba-aa5a6e55dff3" height="18" align="absmiddle" alt="" title="Durham University">
 
 I like figuring out what slows software down. So far that’s taken me from tracking down bottlenecks in a Java backend to simulating how objects move under gravity.
 
@@ -30,7 +30,7 @@ I’ve also worked with assembly and SQL.
 
 I use OpenMP for parallel programming and Gymnasium with Box2D for reinforcement learning.
 
-## 🎓 Durham University
+## 🎓 Durham University&nbsp;<img src="https://github.com/user-attachments/assets/df9f22c8-32b1-4198-88ba-aa5a6e55dff3" height="21" align="absmiddle" alt="" title="Durham University">
 
 **BSc (Hons) Computer Science · 2:1 · 2023–2026**
 
@@ -70,7 +70,7 @@ I built a learning experience in Godot where players explore a 3D environment an
 
 ## Experience
 
-**Computer Systems Practical Demonstrator · Durham University**  
+**Computer Systems Practical Demonstrator · Durham University**&nbsp;<img src="https://github.com/user-attachments/assets/df9f22c8-32b1-4198-88ba-aa5a6e55dff3" height="14" align="absmiddle" alt="" title="Durham University">  
 _Oct 2025 – Mar 2026_
 
 I helped students debug C and assembly code in computer architecture, operating systems and embedded systems labs. I also marked practical work and gave individual feedback.
