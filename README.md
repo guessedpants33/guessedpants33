@@ -46,6 +46,10 @@ I built a hierarchical federated learning simulator in Python and PyTorch. To co
 
 On an IoT cybersecurity dataset with **1.98 million rows**, my system reached **91.3% accuracy**. In simulation, it achieved roughly **136× the throughput of FedAvg**.
 
+[**Week 10 poster (PDF)**](https://github.com/guessedpants33/guessedpants33/blob/main/Federated_Learning_Engineering_Poster.pdf) · The poster uses a separate synthetic benchmark to compare compression and client selection.
+
+[![Federated learning architecture and synthetic benchmark results](https://raw.githubusercontent.com/guessedpants33/guessedpants33/main/Federated_Learning_Engineering_Poster.png)](https://github.com/guessedpants33/guessedpants33/blob/main/Federated_Learning_Engineering_Poster.pdf)
+
 ## Projects
 
 ### 🦿 Teaching a two-legged robot to walk
