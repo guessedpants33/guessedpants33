@@ -1,4 +1,4 @@
-# Hi, I’m Rafay
+# Hello, I’m Rafay, Sofware Engineer from Durham University
 
 ### Computer Science graduate from Durham University&nbsp;<img src="https://github.com/user-attachments/assets/df9f22c8-32b1-4198-88ba-aa5a6e55dff3" height="18" align="absmiddle" alt="" title="Durham University">
 
@@ -8,7 +8,7 @@ My interests span **artificial intelligence**, **distributed systems**, **high-p
 
 [LinkedIn](https://www.linkedin.com/in/m-rafay-abbas/) · [Dissertation](#dissertation) · [Projects](#projects) · [Experience](#experience)
 
-## 🛠️ My toolkit
+## 🛠️ My Tech Stack
 
 **Languages**
 
