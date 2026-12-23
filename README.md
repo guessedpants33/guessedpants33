@@ -42,23 +42,27 @@ On an IoT cybersecurity dataset with **1.98 million rows**, my system reached **
 
 ## Projects
 
-### 🦿 Teaching a two-legged robot to walk
+### Year 3
+
+#### 🦿 Reinforcement learning with BipedalWalker
 
 I trained a simulated walker to balance and move forward by controlling its hips and knees. I used Soft Actor-Critic on standard terrain and TD3 on the harder course, tracking how quickly each agent learned.
 
 [Standard terrain · SAC](https://github.com/guessedpants33/Artificial-Intelligence/blob/main/Reinforcement%20Learning%20Bipedal%20Walker/djsh68-agent-code-final.py) · [Hardcore terrain · TD3](https://github.com/guessedpants33/Artificial-Intelligence/blob/main/Reinforcement%20Learning%20Bipedal%20Walker/djsh68-agent-code-hardcore.py) · [Project report (PDF)](https://github.com/guessedpants33/Artificial-Intelligence/blob/main/Reinforcement%20Learning%20Bipedal%20Walker/rl_report.pdf)
 
-### 🪐 Simulating gravity in parallel
+#### 🪐 Parallel N-body simulation
 
 In an N-body simulation, every object pulls on every other object. Double the number of objects and you roughly quadruple the number of pairs to consider.
 
 I built a C++ simulator that updates positions and handles collisions, then used OpenMP to share the work across threads. On Durham’s Hamilton computing cluster, I measured a **9–10× speed-up with 16 threads**.
 
-### 🖼️ Small neural networks for CIFAR-100
+#### 🖼️ Deep learning on CIFAR-100
 
 How much can a network learn with a tight parameter budget? I trained PyTorch models to classify and generate images. For the generators, I checked sample diversity, measured FID and looked at how one generated image changed into another as I moved between points in latent space.
 
-### 🎮 A VR story game for IBM SkillsBuild
+### Other projects
+
+#### 🎮 A VR story game for IBM SkillsBuild
 
 I built a learning experience in Godot where players explore a 3D environment and interact with objects as the story unfolds.
 
