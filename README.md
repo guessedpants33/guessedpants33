@@ -60,6 +60,10 @@ I built a C++ simulator that updates positions and handles collisions, then used
 
 How much can a network learn with a tight parameter budget? I trained PyTorch models to classify and generate images. For the generators, I checked sample diversity, measured FID and looked at how one generated image changed into another as I moved between points in latent space.
 
+#### 📰 Food insecurity and mutual aid in The Guardian (CMHSS)
+
+I used topic modelling and keyword searches to analyse **13,670 articles** from *The Guardian* (1999–2025). I compared coverage of community-led support with coverage of food banks and welfare policy. The share of articles matching mutual aid keywords peaked in **2020**.
+
 ### Other projects
 
 #### 🎮 A VR story game for IBM SkillsBuild
