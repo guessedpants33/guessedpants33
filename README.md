@@ -8,27 +8,17 @@ My interests span **artificial intelligence**, **distributed systems**, **high-p
 
 [LinkedIn](https://www.linkedin.com/in/m-rafay-abbas/) · [Dissertation](#dissertation) · [Projects](#projects) · [Experience](#experience)
 
-## 🛠️ My Tech Stack
+## Tech Stack
 
-**Languages**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="38" height="38" alt="Java" title="Java">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" width="38" height="38" alt="C" title="C">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" title="C++">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/haskell/haskell-original.svg" width="38" height="38" alt="Haskell" title="Haskell">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript">
-
-I’ve also worked with assembly and SQL.
-
-**Libraries, engines and tools**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pytorch/pytorch-original.svg" width="38" height="38" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" width="38" height="38" alt="NumPy" title="NumPy">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/godot/godot-original.svg" width="38" height="38" alt="Godot" title="Godot">&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git">
-
-I use OpenMP for parallel programming and Gymnasium with Box2D for reinforcement learning.
+<table>
+  <tr><td><strong>Languages</strong></td><td><img src="icons/java.svg" width="32" height="32" align="middle" alt="Java" title="Java">&nbsp;&nbsp;&nbsp;<img src="icons/python.svg" width="32" height="32" align="middle" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;<img src="icons/c.svg" width="32" height="32" align="middle" alt="C" title="C">&nbsp;&nbsp;&nbsp;<img src="icons/cplusplus.svg" width="32" height="32" align="middle" alt="C++" title="C++">&nbsp;&nbsp;&nbsp;<img src="icons/haskell.svg" width="32" height="32" align="middle" alt="Haskell" title="Haskell">&nbsp;&nbsp;&nbsp;<img src="icons/javascript.svg" width="32" height="32" align="middle" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;&nbsp;<img src="icons/assembly.svg" width="32" height="32" align="middle" alt="Assembly" title="Assembly">&nbsp;&nbsp;&nbsp;<img src="icons/bash.svg" width="32" height="32" align="middle" alt="Bash" title="Bash"></td></tr>
+  <tr><td><strong>AI &amp; Machine Learning</strong></td><td><img src="icons/pytorch.svg" width="32" height="32" align="middle" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;&nbsp;<img src="icons/tensorflow.svg" width="32" height="32" align="middle" alt="TensorFlow" title="TensorFlow">&nbsp;&nbsp;&nbsp;<img src="icons/scikitlearn.svg" width="32" height="32" align="middle" alt="scikit-learn" title="scikit-learn">&nbsp;&nbsp;&nbsp;<img src="icons/gymnasium.svg" width="32" height="32" align="middle" alt="Gymnasium" title="Gymnasium"></td></tr>
+  <tr><td><strong>Scientific Computing</strong></td><td><img src="icons/numpy.svg" width="32" height="32" align="middle" alt="NumPy" title="NumPy">&nbsp;&nbsp;&nbsp;<img src="icons/pandas.svg" width="32" height="32" align="middle" alt="pandas" title="pandas">&nbsp;&nbsp;&nbsp;<img src="icons/matplotlib.svg" width="32" height="32" align="middle" alt="Matplotlib" title="Matplotlib">&nbsp;&nbsp;&nbsp;<img src="icons/jupyter.svg" width="32" height="32" align="middle" alt="Jupyter" title="Jupyter">&nbsp;&nbsp;&nbsp;<img src="icons/openmp.svg" width="32" height="32" align="middle" alt="OpenMP" title="OpenMP"></td></tr>
+  <tr><td><strong>Databases</strong></td><td><img src="icons/sql.svg" width="32" height="32" align="middle" alt="SQL" title="SQL">&nbsp;&nbsp;&nbsp;<img src="icons/postgresql.svg" width="32" height="32" align="middle" alt="PostgreSQL" title="PostgreSQL">&nbsp;&nbsp;&nbsp;<img src="icons/mysql.svg" width="32" height="32" align="middle" alt="MySQL" title="MySQL">&nbsp;&nbsp;&nbsp;<img src="icons/mongodb.svg" width="32" height="32" align="middle" alt="MongoDB" title="MongoDB"></td></tr>
+  <tr><td><strong>Web &amp; Typesetting</strong></td><td><img src="icons/html5.svg" width="32" height="32" align="middle" alt="HTML5" title="HTML5">&nbsp;&nbsp;&nbsp;<img src="icons/css3.svg" width="32" height="32" align="middle" alt="CSS3" title="CSS3">&nbsp;&nbsp;&nbsp;<img src="icons/latex.svg" width="32" height="32" align="middle" alt="LaTeX" title="LaTeX"></td></tr>
+  <tr><td><strong>Graphics &amp; Simulation</strong></td><td><img src="icons/godot.svg" width="32" height="32" align="middle" alt="Godot" title="Godot">&nbsp;&nbsp;&nbsp;<img src="icons/box2d.svg" width="32" height="32" align="middle" alt="Box2D" title="Box2D">&nbsp;&nbsp;&nbsp;<img src="icons/blender.svg" width="32" height="32" align="middle" alt="Blender" title="Blender"></td></tr>
+  <tr><td><strong>Developer Tools</strong></td><td><img src="icons/git.svg" width="32" height="32" align="middle" alt="Git" title="Git">&nbsp;&nbsp;&nbsp;<img src="icons/github-contrast.svg" width="32" height="32" align="middle" alt="GitHub" title="GitHub">&nbsp;&nbsp;&nbsp;<img src="icons/linux.svg" width="32" height="32" align="middle" alt="Linux" title="Linux">&nbsp;&nbsp;&nbsp;<img src="icons/docker.svg" width="32" height="32" align="middle" alt="Docker" title="Docker">&nbsp;&nbsp;&nbsp;<img src="icons/maven.svg" width="32" height="32" align="middle" alt="Maven" title="Maven">&nbsp;&nbsp;&nbsp;<img src="icons/gradle.svg" width="32" height="32" align="middle" alt="Gradle" title="Gradle"></td></tr>
+</table>
 
 ## 🎓 Durham University&nbsp;<img src="https://github.com/user-attachments/assets/df9f22c8-32b1-4198-88ba-aa5a6e55dff3" height="21" align="absmiddle" alt="" title="Durham University">
 
