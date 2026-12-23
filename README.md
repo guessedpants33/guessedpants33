@@ -64,6 +64,8 @@ How much can a network learn with a tight parameter budget? I trained PyTorch mo
 
 I used topic modelling and keyword searches to analyse **13,670 articles** from *The Guardian* (1999–2025). I compared coverage of community-led support with coverage of food banks and welfare policy. The share of articles matching mutual aid keywords peaked in **2020**.
 
+[Source code](https://github.com/guessedpants33/CMHSS) · [Project report (PDF)](https://github.com/guessedpants33/CMHSS/blob/main/report.pdf)
+
 ### Other projects
 
 #### 🎮 A VR story game for IBM SkillsBuild
